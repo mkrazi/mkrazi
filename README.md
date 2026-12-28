@@ -1,21 +1,21 @@
-<div align="center">
+&#x20;\<div align="center">
 
-# Hi , I'm Muhammed Razi 
+# Hi, I'm Muhammed Razi
 
-### 🚀 Flutter Developer • Computer Science Student • AI/ML Enthusiast
+### Flutter Developer • Computer Science Student • AI/ML Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Flutter+Developer;Computer+Science+Student;Building+Real-World+Applications;Always+Learning+New+Technologies" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Flutter+Developer;Computer+Science+Student;AI+Engineering+Enthusiast;Building+Real-World+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&duration=3500\&pause=1000\&color=6C63FF\&center=true\&vCenter=true\&width=600\&lines=Flutter+Developer;Computer+Science+Student;AI+Engineering+Enthusiast;Building+Real-World+Applications)" />
 
-<img src="https://komarev.com/ghpvc/?username=mkrazi&label=Profile+Views&color=6C63FF&style=for-the-badge" />
+\<img src="[https://komarev.com/ghpvc/?username=mkrazi&label=Profile+Views&color=6C63FF&style=for-the-badge](https://komarev.com/ghpvc/?username=mkrazi\&label=Profile+Views\&color=6C63FF\&style=for-the-badge)" />
 
-</div>
+\</div>
 
 ---
 
-#  About Me
+# About Me
 
 ```yaml
-Name: Muhammed Razi 
+Name: Muhammed Razi
 Location: Kerala, India
 
 Education:
@@ -25,64 +25,84 @@ Education:
 Current Focus:
    Flutter Development
    Firebase
-   AI & Machine Learning
+   AI Engineering
+   Machine Learning
    Software Engineering
 
 Currently Building:
+   Malayalam AI Voice Assistant
    Billeez Admin Portal
 
 Goal:
-   Build software that solves real-world problems.
+   Build intelligent software that solves real-world problems.
 ```
 
 ---
 
-#  Portfolio
+# Portfolio
 
 ### 🌐 Portfolio
+
 Coming Soon...
 
 ### LinkedIn
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-razi-mk/)
+
 
 ### 📧 Email
 
-razimkmuhammed@gmail.com
+[razimkmuhammed@gmail.com](mailto\:razimkmuhammed@gmail.com)
 
 ---
 
-#  Tech Stack
+# Tech Stack
 
 ### Languages
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,c,dart,html,css,js,sql"/>
-</p>
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=python,java,c,dart,html,css,js,sql](https://skillicons.dev/icons?i=python,java,c,dart,html,css,js,sql)"/>
+\</p>
 
 ### Frameworks
 
-<p>
-<img src="https://skillicons.dev/icons?i=flutter,firebase,nodejs"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=flutter,firebase,nodejs](https://skillicons.dev/icons?i=flutter,firebase,nodejs)"/>
+\</p>
 
 ### Database
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)"/>
+\</p>
 
 ### Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman)"/>
+\</p>
 
 ---
 
-#  Current Projects
+# Current Projects
 
-##  Billeez Admin Portal
+## 🎙️ Malayalam AI Voice Assistant
+
+> AI-powered Malayalam voice assistant built using Python, Streamlit, and Sarvam AI.
+
+- Malayalam Speech-to-Text
+- AI-powered conversational responses
+- Malayalam Text-to-Speech
+- Voice-based interaction
+- Conversation history
+- Deployed using Streamlit Community Cloud
+
+**Live Demo:** [Try the Assistant](https://malayalam-ai-voice-assistant.streamlit.app/)
+
+**GitHub:** [View Repository](https://github.com/mkrazi/Malayalam-AI-Voice-Assistant)
+
+---
+
+## Billeez Admin Portal
 
 > Flutter-based Admin Dashboard
 
@@ -94,7 +114,7 @@ razimkmuhammed@gmail.com
 
 ---
 
-##  Student Management System
+## Student Management System
 
 - Java Swing
 - MySQL
@@ -103,7 +123,7 @@ razimkmuhammed@gmail.com
 
 ---
 
-##  Gem5 COA Simulation
+## Gem5 COA Simulation
 
 Performance Analysis
 
@@ -113,50 +133,41 @@ Performance Analysis
 
 ---
 
-##  Shop Management App
+## Shop Management App
 
-Flutter + SQLite
+- Flutter
+- SQLite
 
 ---
 
 # GitHub Analytics
 
-<p align="center">
-
-
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=mkrazi&theme=tokyonight"/>
-
-</p>
-
-
-
+\<p align="center"> \<img height="180em" src="[https://github-readme-streak-stats.herokuapp.com/?user=mkrazi&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=mkrazi\&theme=tokyonight)"/> \</p>
 
 ---
 
-#  Currently Learning
+# Currently Learning
 
+- AI Engineering
+- Machine Learning & Deep Learning
+- Generative AI and LLMs
 - Flutter Architecture
-- Firebase
-- AI/ML
-- Software Engineering
+- Backend Development
 - System Design
 
 ---
 
-#  Goals for 2026
+# Goals for 2026
 
-- ✅ Master Flutter
-- ✅ Build Production Apps
-- ✅ Open Source Contributions
-- ✅ Learn Backend Development
-- ✅ Crack Software Engineering Internship
+- Build real-world AI applications
+- Develop industry-level software projects
+- Improve problem-solving skills
+- Explore open-source contributions
+- Become placement-ready
 
 ---
 
-
-
-<div align="center">
+\<div align="center">
 
 ### Thanks for visiting my profile!
 
@@ -164,4 +175,4 @@ Flutter + SQLite
 
 ⭐ Don't forget to star my repositories if you find them useful!
 
-</div>
+\</div>
