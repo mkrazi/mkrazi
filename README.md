@@ -1,14 +1,14 @@
-&#x20;\<div align="center">
+ <div align="center">
 
 # Hi, I'm Muhammed Razi
 
 ### Flutter Developer • Computer Science Student • AI/ML Enthusiast
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Flutter+Developer;Computer+Science+Student;AI+Engineering+Enthusiast;Building+Real-World+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&duration=3500\&pause=1000\&color=6C63FF\&center=true\&vCenter=true\&width=600\&lines=Flutter+Developer;Computer+Science+Student;AI+Engineering+Enthusiast;Building+Real-World+Applications)" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Flutter+Developer;Computer+Science+Student;AI+Engineering+Enthusiast;Building+Real-World+Applications" />
 
-\<img src="[https://komarev.com/ghpvc/?username=mkrazi&label=Profile+Views&color=6C63FF&style=for-the-badge](https://komarev.com/ghpvc/?username=mkrazi\&label=Profile+Views\&color=6C63FF\&style=for-the-badge)" />
+<img src="https://komarev.com/ghpvc/?username=mkrazi&label=Profile+Views&color=6C63FF&style=for-the-badge" />
 
-\</div>
+</div>
 
 ---
 
@@ -47,11 +47,11 @@ Coming Soon...
 
 ### LinkedIn
 
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-razi-mk/)
 
 ### 📧 Email
 
-[razimkmuhammed@gmail.com](mailto\:razimkmuhammed@gmail.com)
+razimkmuhammed@gmail.com
 
 ---
 
@@ -59,27 +59,27 @@ Coming Soon...
 
 ### Languages
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=python,java,c,dart,html,css,js,sql](https://skillicons.dev/icons?i=python,java,c,dart,html,css,js,sql)"/>
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,java,c,dart,html,css,js,sql"/>
+</p>
 
 ### Frameworks
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=flutter,firebase,nodejs](https://skillicons.dev/icons?i=flutter,firebase,nodejs)"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=flutter,firebase,nodejs"/>
+</p>
 
 ### Database
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=mysql"/>
+</p>
 
 ### Tools
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman)"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman"/>
+</p>
 
 ---
 
@@ -142,7 +142,9 @@ Performance Analysis
 
 # GitHub Analytics
 
-\<p align="center"> \<img height="180em" src="[https://github-readme-streak-stats.herokuapp.com/?user=mkrazi&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=mkrazi\&theme=tokyonight)"/> \</p>
+<p align="center">
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=mkrazi&theme=tokyonight"/>
+</p>
 
 ---
 
@@ -167,7 +169,7 @@ Performance Analysis
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Thanks for visiting my profile!
 
@@ -175,4 +177,4 @@ Performance Analysis
 
 ⭐ Don't forget to star my repositories if you find them useful!
 
-\</div>
+</div>
